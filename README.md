@@ -32,5 +32,40 @@ To run this application, please install [holoReg](https://github.com/showteeth/h
 
 ## Usage
 
+There are two ways to run the Shiny application: **Docker image** and **command line**.
 
+### Docker image
+
+```bash
+# pull the image
+docker pull soyabean/holoregshiny:0.4.1 # small size, without the Human and Mouse Data Libraries required by BART (https://github.com/zanglab/bart2)
+# docker pull soyabean/holoregshiny:0.4.2 # full size
+
+# run the image
+docker run --rm -p 3838:3838 holoregshiny:0.4.1
+# docker run --rm -p 3838:3838 holoregshiny:0.4.2 # full size
+```
+
+After running the above codes, open browser and enter `http://localhost:3838/`. The Shiny application is ready to use.
+
+<hr />
+
+### Command line
+
+Clone the codes:
+```bash
+git clone git@github.com:showteeth/holoRegShiny.git
+```
+
+Open R and run:
+```r
+shiny::runApp('/path/to/holoRegShiny')
+```
+
+<hr />
+
+## Contact
+For any question, feature request or bug report please write an email to `songyb0519@gmail.com`.
+
+<hr />
 

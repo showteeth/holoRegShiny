@@ -1,0 +1,11 @@
+name: holoregshiny
+title:
+username: yabean
+account: yabean
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18677188
+appGuid:
+bundleId: 13002885
+url: https://yabean.shinyapps.io/holoregshiny/
+version: 1
