@@ -2,6 +2,8 @@
 
 To run this application, please install [holoReg](https://github.com/showteeth/holoReg) first.
 
+<mark>**A demo instance is available at [holoRegShiny](https://yabean.shinyapps.io/holoregshiny/).**</mark>
+
 ## File structure
 
 * `examples` folder: contains all example datasets used.
